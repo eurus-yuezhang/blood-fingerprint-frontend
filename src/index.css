@@ -1,0 +1,61 @@
+:root {
+  font-family: Inter, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e7f0f3;
+  background:
+    radial-gradient(circle at top, rgba(28, 94, 113, 0.22), transparent 28%),
+    linear-gradient(180deg, #08111b, #0b1522 42%, #07111b 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top, rgba(24, 92, 109, 0.18), transparent 22%),
+    linear-gradient(180deg, #07111b, #0a1320 48%, #07111b 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.98;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid rgba(104, 224, 222, 0.65);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
